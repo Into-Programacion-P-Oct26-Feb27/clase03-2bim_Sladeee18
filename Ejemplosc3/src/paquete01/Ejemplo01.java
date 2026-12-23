@@ -38,3 +38,6 @@ public class Ejemplo01 {
     }
     
 }
+/*
+el punto lengt da el numero de filas de arreglos bidimencionales
+*/
