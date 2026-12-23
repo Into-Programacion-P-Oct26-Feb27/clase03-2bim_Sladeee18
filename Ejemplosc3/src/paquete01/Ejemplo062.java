@@ -24,10 +24,15 @@ public class Ejemplo062 {
         */
         int suma = 0;
         int valor;
+        int sumaIndies = 0;
         for (int fila = 0; fila < arreglo1.length; fila++) {
             for (int col = 0; col < arreglo1[fila].length; col++) {
                 valor = arreglo1[fila][col];
-                if (fila==col){
+                sumaIndies = fila + col;
+                if ( sumaIndies % 2 == 0 &&  sumaIndies >0 ){
+                    /*
+                    En esta condicion  suma valor al acumulador suma solo cuando sumaIndies es un número par y mayor que cero.
+                    */
                     suma = suma + valor;
                 }
                 
